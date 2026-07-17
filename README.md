@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi 👋, I'm Rabbia Jamil
 
-<!--
-**rabbiajamil/rabbiajamil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Computer Science Student
 
-Here are some ideas to get you started:
+I am passionate about building AI, Machine Learning, and Flutter applications. I enjoy learning new technologies and creating real-world software projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Flutter
+- Python
+- Deep Learning
+- Git & GitHub
+
+---
+
+## 💻 Languages & Tools
+
+- Python
+- C++
+- C
+- Flutter
+- Dart
+- TensorFlow
+- Keras
+- OpenCV
+- MySQL
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 📂 Featured Projects
+
+### 🇵🇰 Pakistan Heritage AI
+Deep Learning model that classifies Pakistan's historical landmarks.
+
+### 🖥️ Producer Consumer System
+Operating System synchronization project implemented in C.
+
+### 📚 Book Grocer Flutter App
+A modern Flutter UI for an online bookstore.
+
+---
+
+## 🎯 Goals
+
+✔ Build AI Projects
+✔ Learn Full Stack Development
+✔ Contribute to Open Source
+✔ Secure a Software Engineering Internship
+
+---
+
+
+
+🌍 Pakistan
+
+Thanks for visiting my profile! 😊
